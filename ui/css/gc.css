@@ -1,0 +1,19 @@
+/* Graph Control additions: only the moves list and the scope switch, built from Fast Workflow Pro's own tokens. */
+.gc-scroll{ flex: 1; min-height: 0; overflow: hidden auto; }
+.gc-scroll::-webkit-scrollbar{ width: 6px; } .gc-scroll::-webkit-scrollbar-thumb{ border-radius: 9999px; background: rgb(var(--fx-fg1) / .12); }
+html body .psec{ margin-bottom: 4px; }
+.gc-clip{ max-width: 62%; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; font-size: 11px; color: rgb(var(--fx-fg2)); }
+.gc-moves{ margin-top: 4px; border-radius: 10px; background: rgb(var(--fx-s1)); box-shadow: var(--sk-ring); overflow: hidden auto; max-height: 132px; }
+.gc-move{ display: flex; align-items: center; gap: 8px; height: 26px; padding: 0 9px; font-size: 11px; color: rgb(var(--fx-control-fg)); cursor: pointer; }
+.gc-move + .gc-move{ box-shadow: inset 0 .5px rgb(var(--fx-line2)); }
+.gc-move:hover{ background: rgb(var(--fx-hover)); color: rgb(var(--fx-fg1)); }
+.gc-move input{ width: 12px; height: 12px; margin: 0; }
+.gc-move span{ flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.gc-move b{ font-weight: 500; font-variant-numeric: tabular-nums; color: rgb(var(--fx-fg3)); }
+.gc-empty{ padding: 8px 9px; font-size: 11px; line-height: 1.5; text-align: right; color: rgb(var(--fx-fg2)); }
+html body .gc-scope{ margin: 6px 0 0; }
+html body .gc-canvas{ cursor: ew-resize; touch-action: none; }
+html body .gc-status{ flex-shrink: 0; padding: 5px 8px 7px; font-size: 11px; line-height: 1.5; min-height: 29px; }
+html body .gc-num::-webkit-inner-spin-button{ -webkit-appearance: none; margin: 0; }
+html body .gc-srow input[type=range]{ min-width: 0; }
+html body .gc-preset.is-first{ order: -1; }

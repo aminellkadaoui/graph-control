@@ -1,0 +1,9 @@
+dist/
+node_modules/
+.DS_Store
+.debug
+*.log
+*.p12
+*.pem
+*.key
+.env*

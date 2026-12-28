@@ -1,0 +1,65 @@
+<!doctype html>
+<html data-fx-theme="dark" data-fx-accent="blue">
+<head>
+    <meta charset="utf-8"><title>Graph Control</title>
+    <link rel="stylesheet" href="css/fwp-theme.css">
+    <link rel="stylesheet" href="css/fwp-graph.css">
+    <link rel="stylesheet" href="css/gc.css">
+    <script src="js/fwp-theme.js"></script>
+</head>
+<body>
+    <div class="screen">
+        <div class="top-bar"><span class="top-bar-title">Graph Control</span></div>
+        <div class="gc-scroll">
+            <div id="graph-list" class="graph-list">
+                <!-- GRAPH (preview + controls merged) -->
+                <div class="psec" id="sec-graph-main">
+                    <div class="gc-gprev">
+                        <div class="gc-gtop">
+                            <button class="gc-ref" id="gc-ref" title="خذ الـGraph من المقطع المحدد">↻</button>
+                            <button class="active" id="gc-tab-spd">Speed</button>
+                            <button id="gc-tab-val">Value</button>
+                            <button class="gc-save-btn" id="gc-save" title="احفظه Preset">+</button>
+                        </div>
+                        <canvas class="gc-canvas" id="gc-canvas"></canvas>
+                    </div>
+                    <div class="gc-srow"><label>In</label><input type="range" id="gc-sI" min="0" max="100" value="75"><input type="number" class="gc-num" id="gc-nI" min="0" max="100" value="75"><span class="gc-unit">%</span></div>
+                    <div class="gc-srow"><label>Out</label><input type="range" id="gc-sO" min="0" max="100" value="75"><input type="number" class="gc-num" id="gc-nO" min="0" max="100" value="75"><span class="gc-unit">%</span></div>
+                    <button class="tool-wide-btn gc-apply-wide" id="gc-apply" title="طبّق على نفس الـKeyframes">
+                        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+                        <span>Apply</span>
+                    </button>
+                </div>
+
+                <!-- MOVES: which moves of the selected clip / layer the curve goes on -->
+                <div class="psec" id="sec-graph-moves">
+                    <div class="presets-head"><span class="tools-section-label">Keyframes</span><span class="gc-clip" id="gc-clip" dir="auto"></span></div>
+                    <div class="gc-moves" id="gc-moves"></div>
+                    <div class="gc-gtop gc-scope hidden" id="gc-scope" dir="rtl"><button class="active" data-scope="all">كل الحركة</button><button data-scope="playhead">عند المؤشر</button></div>
+                </div>
+
+                <!-- GRAPH ACTIONS (Reverse / Copy / Paste — separate, toggle from the gear) -->
+                <div class="psec" id="sec-graph-actions">
+                    <div class="gc-iconrow">
+                        <button class="gc-ibtn" id="gc-reverse" title="اعكس In و Out"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="17 1 21 5 17 9"/><path d="M3 11V9a4 4 0 0 1 4-4h14"/><polyline points="7 23 3 19 7 15"/><path d="M21 13v2a4 4 0 0 1-4 4H3"/></svg></button>
+                        <button class="gc-ibtn" id="gc-copy" title="انسخ الـGraph"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg></button>
+                        <button class="gc-ibtn" id="gc-paste" title="الصق الـGraph"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"/><rect x="8" y="2" width="8" height="4" rx="1"/></svg></button>
+                    </div>
+                </div>
+
+                <div class="psec" id="sec-graph-presets">
+                    <div class="presets-head">
+                        <span class="tools-section-label">Presets</span>
+                        <button id="gc-pmode" class="pmode-btn" title="Speed ⇄ Value">Speed</button>
+                    </div>
+                    <div class="gc-presets" id="gc-presets"></div>
+                </div>
+            </div>
+        </div>
+        <div class="gc-status" id="gc-status"></div>
+    </div>
+    <script src="js/host.js"></script>
+    <script src="js/app.js"></script>
+    <script src="js/fwp-fx.js"></script>
+</body>
+</html>
