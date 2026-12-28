@@ -31,7 +31,7 @@ The buttons are in English. The short status messages, the tooltips and the swit
 
 ## Install in Premiere Pro
 
-1. Download `Graph-Control.ccx` from the [latest release](https://github.com/aminellkadaoui/graph-control/releases/latest).
+1. Download `Graph-Control.ccx` from the [latest release](https://github.com/aminellkadaoui/graph-control/releases/latest), or [from the website](https://aminellkadaoui.com/graph-control/download/Graph-Control.ccx) if your network blocks GitHub downloads.
 2. Double-click it. The Creative Cloud app opens and warns you that the plugin does not come from Adobe's marketplace. Press **Install**.
 3. In Premiere: **Window › UXP Plugins › Graph Control**.
 
@@ -41,7 +41,7 @@ Select a clip that has at least two Keyframes, pick a Preset or shape the Graph,
 
 This version is not signed, so After Effects ignores it until you allow unsigned extensions. That setting covers **every** unsigned extension on your computer, not only this one, so skip this part if you are not comfortable with it.
 
-1. Close After Effects. Download `Graph-Control-After-Effects.zip` from the latest release and unzip it.
+1. Close After Effects. Download `Graph-Control-After-Effects.zip` from the latest release, or [from the website](https://aminellkadaoui.com/graph-control/download/Graph-Control-After-Effects.zip), and unzip it.
 2. Move the folder `com.amine.graphcontrol` here (create `extensions` if it is missing):
    - Mac: `~/Library/Application Support/Adobe/CEP/extensions/`
    - Windows: `%APPDATA%\Adobe\CEP\extensions\`
@@ -105,7 +105,7 @@ Graph Control does one thing. If you work in After Effects, [Fast Workflow Pro](
 
 تحتاج Premiere Pro 2027 أو أحدث.
 
-1. حمّل `Graph-Control.ccx` من [آخر إصدار](https://github.com/aminellkadaoui/graph-control/releases/latest).
+1. حمّل `Graph-Control.ccx` من [آخر إصدار](https://github.com/aminellkadaoui/graph-control/releases/latest)، أو [من الموقع](https://aminellkadaoui.com/graph-control/download/Graph-Control.ccx) إذا كانت شبكتك تمنع التحميل من GitHub.
 2. اضغط عليه مرتين فيفتح Creative Cloud. ستظهر رسالة لأن الإضافة من خارج متجر Adobe، فاضغط **Install**.
 3. داخل Premiere: ‏**Window › UXP Plugins › Graph Control**.
 
